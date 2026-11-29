@@ -150,6 +150,11 @@
       "preco": 3915.52,
       "ts": "2026-11-27T23:41:26+00:00"
     },
+    "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847": {
+      "nivel": "especial",
+      "preco": 3732.0,
+      "ts": "2026-11-29T23:27:50+00:00"
+    },
     "https://www.promobit.com.br/oferta/playstation-5-edicao-digital-825gb-1-controle-branco-sony-3258863": {
       "nivel": "especial",
       "preco": 3695.23,
@@ -1571,6 +1576,16 @@
       "preco": 3999.0,
       "titulo": "PlayStation5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
       "ts": "2026-11-29T10:51:07+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/591806300917959945455527886794.jpg",
+      "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847/",
+      "loja": "Amazon",
+      "nivel": "especial",
+      "preco": 3732.0,
+      "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
+      "ts": "2026-11-29T23:27:50+00:00"
     }
   ],
   "falhas": {
@@ -1584,7 +1599,7 @@
     },
     "pelando": {
       "aviso_enviado": false,
-      "seguidas": 0
+      "seguidas": 1
     },
     "promobit": {
       "aviso_enviado": false,
@@ -1644,7 +1659,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4161.42,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "buscape",
@@ -1732,7 +1747,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.kabum.com.br/produto/1065184/console-playstation-5-sony-edicao-digital-marvel-s-wolverine-pacote-de-edicao-limitada-825-gb-amarelo-1000056865": {
       "fonte": "kabum",
@@ -1754,7 +1769,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4558.03,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco": {
       "fonte": "kabum",
@@ -1776,7 +1791,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
       "ultimo_preco": 4299.0,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.pelando.com.br/d/playstation-5-slim-digital-1tb-branco-5fd0": {
       "fonte": "pelando",
@@ -1821,6 +1836,28 @@
       "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
       "ultimo_preco": 4748.0,
       "ultimo_visto": "2026-11-29T23:23:06+00:00"
+    },
+    "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277850": {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/420623585317959946633447122869.jpg",
+      "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277850/",
+      "loja": "Amazon",
+      "menor_preco": 4508.0,
+      "primeiro_visto": "2026-11-29T23:27:50+00:00",
+      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
+      "ultimo_preco": 4508.0,
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
+    },
+    "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277851": {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/170615257617959947177921195046.jpg",
+      "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277851/",
+      "loja": "Amazon",
+      "menor_preco": 4748.0,
+      "primeiro_visto": "2026-11-29T23:27:50+00:00",
+      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
+      "ultimo_preco": 4748.0,
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.promobit.com.br/oferta/console-playstation-5-digital-3266893": {
       "fonte": "promobit",
@@ -2218,6 +2255,17 @@
       "ultimo_preco": 3915.52,
       "ultimo_visto": "2026-11-28T00:28:49+00:00"
     },
+    "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847": {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/591806300917959945455527886794.jpg",
+      "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847/",
+      "loja": "Amazon",
+      "menor_preco": 3732.0,
+      "primeiro_visto": "2026-11-29T23:27:50+00:00",
+      "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
+      "ultimo_preco": 3732.0,
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
+    },
     "https://www.promobit.com.br/oferta/playstation-5-edicao-digital-825gb-1-controle-branco-sony-3237252": {
       "fonte": "promobit",
       "imagem": "https://i.promobit.com.br/300/507805980817952412281804455396.png",
@@ -2535,7 +2583,7 @@
       "primeiro_visto": "2026-11-29T18:43:07+00:00",
       "titulo": "PlayStation5 Slim Digital 825GB Pacote ASTRO BOT e Gran Turismo 7",
       "ultimo_preco": 4299.0,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.promobit.com.br/oferta/playstation5-slim-edicao-digital-3238929": {
       "fonte": "promobit",
@@ -2623,7 +2671,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Pré-venda Console Playstation 5 Slim Edição Digital Bundle 30º Aniversário",
       "ultimo_preco": 8199.9,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k": {
       "fonte": "zoom",
@@ -2645,7 +2693,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k": {
       "fonte": "zoom",
@@ -2656,7 +2704,7 @@
       "primeiro_visto": "2026-11-19T18:36:54+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4299.0,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "zoom",
@@ -2678,7 +2726,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 1TB",
       "ultimo_preco": 4749.9,
-      "ultimo_visto": "2026-11-29T23:23:06+00:00"
+      "ultimo_visto": "2026-11-29T23:27:50+00:00"
     },
     "https://www.zoom.com.br/lead?oid=1574164149": {
       "fonte": "zoom",
@@ -20068,6 +20116,27 @@
       "loja": "Amazon",
       "preco": 4748.0,
       "ts": "2026-11-29T23:23:06+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "id": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847",
+      "loja": "Amazon",
+      "preco": 3732.0,
+      "ts": "2026-11-29T23:27:50+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "id": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277850",
+      "loja": "Amazon",
+      "preco": 4508.0,
+      "ts": "2026-11-29T23:27:50+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "id": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277851",
+      "loja": "Amazon",
+      "preco": 4748.0,
+      "ts": "2026-11-29T23:27:50+00:00"
     }
   ],
   "ultima_execucao": {
@@ -20081,11 +20150,11 @@
         "status": "ok"
       },
       "pelando": {
-        "anuncios": 0,
-        "status": "ok"
+        "erro": "HTTP 403 em https://www.pelando.com.br/busca/ps5-slim-digital",
+        "status": "bloqueada"
       },
       "promobit": {
-        "anuncios": 11,
+        "anuncios": 12,
         "status": "ok"
       },
       "zoom": {
@@ -20529,19 +20598,19 @@
         "valor_parcela": null
       },
       {
-        "alertar": false,
-        "cupom": "KABUPLAYSTATION50",
+        "alertar": true,
+        "cupom": null,
         "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/942381608417958412938266247123.png",
-        "link": "https://www.promobit.com.br/oferta/ps5-edicao-digital-2-jogos-ssd-825gb-3272317/",
-        "loja": "Magazine Luiza",
+        "imagem": "https://i.promobit.com.br/300/591806300917959945455527886794.jpg",
+        "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847/",
+        "loja": "Amazon",
         "menor_preco": false,
-        "motivo": "acima do limite normal (R$ 4000)",
-        "nivel": "nenhum",
+        "motivo": "26% abaixo da média recente (R$ 5052); oferta nova",
+        "nivel": "especial",
         "parcelas": null,
-        "preco_total": 4101.74,
+        "preco_total": 3732.0,
         "sem_juros": false,
-        "titulo": "PS5 Edição Digital + 2 Jogos - SSD 825GB",
+        "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
         "valida": true,
         "valor_parcela": null
       },
@@ -20678,6 +20747,23 @@
       {
         "alertar": false,
         "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/420623585317959946633447122869.jpg",
+        "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277850/",
+        "loja": "Amazon",
+        "menor_preco": false,
+        "motivo": "acima do limite normal (R$ 4000)",
+        "nivel": "nenhum",
+        "parcelas": null,
+        "preco_total": 4508.0,
+        "sem_juros": false,
+        "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
+        "valida": true,
+        "valor_parcela": null
+      },
+      {
+        "alertar": false,
+        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/939943/xlarge/Playstation-5-Digital-825gb-Dualsense-Gran-Turismo-7-E-Astro-Bot_1794850716.jpg",
         "link": "https://www.kabum.com.br/produto/939943/console-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco",
@@ -20710,8 +20796,8 @@
         "alertar": false,
         "cupom": null,
         "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/426795480817959944897667893294.jpg",
-        "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277845/",
+        "imagem": "https://i.promobit.com.br/300/170615257617959947177921195046.jpg",
+        "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277851/",
         "loja": "Amazon",
         "menor_preco": false,
         "motivo": "acima do limite normal (R$ 4000)",
@@ -20819,6 +20905,6 @@
       "normal": 4000.0,
       "parcelas_minimas": 10
     },
-    "ts": "2026-11-29T23:23:06+00:00"
+    "ts": "2026-11-29T23:27:50+00:00"
   }
 }

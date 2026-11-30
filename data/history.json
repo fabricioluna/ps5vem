@@ -1679,7 +1679,7 @@
     },
     "pelando": {
       "aviso_enviado": true,
-      "seguidas": 30
+      "seguidas": 31
     },
     "promobit": {
       "aviso_enviado": false,
@@ -1717,7 +1717,7 @@
       "primeiro_visto": "2026-11-20T20:33:06+00:00",
       "titulo": "PlayStation 5 Edição Digital 825GB",
       "ultimo_preco": 4461.03,
-      "ultimo_visto": "2026-11-30T17:00:07+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k": {
       "fonte": "buscape",
@@ -1827,7 +1827,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.kabum.com.br/produto/1065184/console-playstation-5-sony-edicao-digital-marvel-s-wolverine-pacote-de-edicao-limitada-825-gb-amarelo-1000056865": {
       "fonte": "kabum",
@@ -1849,7 +1849,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4461.03,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco": {
       "fonte": "kabum",
@@ -1871,7 +1871,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
       "ultimo_preco": 4399.0,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.pelando.com.br/d/playstation-5-slim-digital-1tb-branco-5fd0": {
       "fonte": "pelando",
@@ -2762,7 +2762,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Pré-venda Console Playstation 5 Slim Edição Digital Bundle 30º Aniversário",
       "ultimo_preco": 8199.9,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k": {
       "fonte": "zoom",
@@ -2784,7 +2784,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k": {
       "fonte": "zoom",
@@ -2795,7 +2795,7 @@
       "primeiro_visto": "2026-11-19T18:36:54+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4258.22,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "zoom",
@@ -2817,7 +2817,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 1TB",
       "ultimo_preco": 4749.9,
-      "ultimo_visto": "2026-11-30T17:28:36+00:00"
+      "ultimo_visto": "2026-11-30T17:38:04+00:00"
     },
     "https://www.zoom.com.br/lead?oid=1574164149": {
       "fonte": "zoom",
@@ -21558,6 +21558,20 @@
       "loja": "Amazon",
       "preco": 4749.9,
       "ts": "2026-11-30T17:28:36+00:00"
+    },
+    {
+      "fonte": "buscape",
+      "id": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+      "loja": "Magazine Luiza",
+      "preco": 4461.03,
+      "ts": "2026-11-30T17:38:04+00:00"
+    },
+    {
+      "fonte": "zoom",
+      "id": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
+      "loja": "Amazon",
+      "preco": 8199.9,
+      "ts": "2026-11-30T17:38:04+00:00"
     }
   ],
   "ultima_execucao": {
@@ -21579,7 +21593,7 @@
         "status": "ok"
       },
       "zoom": {
-        "anuncios": 10,
+        "anuncios": 9,
         "status": "ok"
       }
     },
@@ -21587,14 +21601,42 @@
       {
         "cupom": null,
         "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/391291571317960560993485115635.jpg",
-        "link": "https://www.promobit.com.br/oferta/jogo-ratshaker-ps5-3280574/",
+        "imagem": "https://i.promobit.com.br/300/781751052917960597242672780225.jpg",
+        "link": "https://www.promobit.com.br/oferta/jogo-mafia-definitive-edition-para-ps5-ps4-ps5-pro-aprimorado-3280866/",
         "loja": "Playstation",
         "motivo": "falta 'digital' no título",
         "parcelas": null,
-        "preco_total": 8.95,
+        "preco_total": 29.98,
         "sem_juros": false,
-        "titulo": "Jogo Ratshaker - PS5",
+        "titulo": "Jogo Mafia: Definitive Edition para PS5 - PS4 - PS5 Pro Aprimorado",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/861864218517960594053542027468.png",
+        "link": "https://www.promobit.com.br/oferta/jogo-hogwarts-legacy-versao-ps5-edicao-standard-ps5-pro-aprimorado-3280820/",
+        "loja": "Playstation",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 29.99,
+        "sem_juros": false,
+        "titulo": "Jogo Hogwarts Legacy Versão PS5 - Edição Standard - PS5 Pro Aprimorado",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/233643494117960595862960680187.png",
+        "link": "https://www.promobit.com.br/oferta/jogo-dead-space-ps5-edicao-standard-3280851/",
+        "loja": "Playstation",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 33.89,
+        "sem_juros": false,
+        "titulo": "Jogo Dead Space - PS5 - Edição Standard",
         "valida": false,
         "valor_parcela": null
       },
@@ -21671,6 +21713,20 @@
       {
         "cupom": null,
         "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/685135222417960595487445570172.png",
+        "link": "https://www.promobit.com.br/oferta/jogo-final-fantasy-vii-rebirth-digital-deluxe-edition-ps5-ps5-pro-aprimorado-3280837/",
+        "loja": "Playstation",
+        "motivo": "palavra proibida 'pro'",
+        "parcelas": null,
+        "preco_total": 59.98,
+        "sem_juros": false,
+        "titulo": "Jogo FINAL FANTASY VII REBIRTH Digital Deluxe Edition - PS5 - PS5 Pro Aprimorado",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
         "imagem": "https://i.promobit.com.br/300/504756706117960592188373188378.png",
         "link": "https://www.promobit.com.br/oferta/jogo-godzilla-destroy-all-monsters-melee-remastered-ps5-3280800/",
         "loja": "Playstation",
@@ -21698,20 +21754,6 @@
       },
       {
         "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/929224071517960591114526357385.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-forza-horizon-5-standard-edition-ps5-ps5-pro-aprimorado-3280782/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 99.6,
-        "sem_juros": false,
-        "titulo": "Jogo Forza Horizon 5 Standard Edition - PS5 - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/904814/xlarge/Capa-De-Prote-o-Antipoeira-Para-Playstation-5-Slim-Digital-E-Ulta-Preta_1770928920.jpg",
         "link": "https://www.kabum.com.br/produto/904814/capa-de-protecao-antipoeira-para-playstation-5-slim-digital-e-ulta-preta",
@@ -21725,16 +21767,16 @@
         "valor_parcela": 33.3
       },
       {
-        "cupom": "CUPOMLU",
+        "cupom": null,
         "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/811779922217960584383948039889.png",
-        "link": "https://www.promobit.com.br/oferta/god-of-war-ragnarok-ps5-santa-monica-studio-3280721/",
-        "loja": "Magazine Luiza",
+        "imagem": "https://i.promobit.com.br/300/894340587317960594536461448146.png",
+        "link": "https://www.promobit.com.br/oferta/jogo-battlefield-6-ps5-edicao-standard-ps5-pro-aprimorado-3280830/",
+        "loja": "Playstation",
         "motivo": "falta 'digital' no título",
         "parcelas": null,
-        "preco_total": 111.0,
+        "preco_total": 115.46,
         "sem_juros": false,
-        "titulo": "God of War Ragnarök PS5 Santa Mônica Studio",
+        "titulo": "Jogo Battlefield 6 - PS5 - Edição Standard - PS5 Pro Aprimorado",
         "valida": false,
         "valor_parcela": null
       },
@@ -21810,6 +21852,20 @@
       },
       {
         "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/253283587417960593435813429693.jpg",
+        "link": "https://www.promobit.com.br/oferta/jogo-nba-2k27-ps5-standard-edition-ps5-pro-aprimorado-3280815/",
+        "loja": "Playstation",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 157.05,
+        "sem_juros": false,
+        "titulo": "Jogo NBA 2K27 - PS5 - Standard Edition - PS5 Pro Aprimorado",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/625046/xlarge/Suporte-Cooler-Carregador-3-Usb-Playstation-5-Digital-Ultra-Base_1746630649.jpg",
         "link": "https://www.kabum.com.br/produto/625046/suporte-cooler-carregador-3-usb-playstation-5-digital-ultra-base",
@@ -21821,20 +21877,6 @@
         "titulo": "Suporte Cooler Carregador 3 Usb Playstation 5 Digital Ultra Base",
         "valida": false,
         "valor_parcela": 26.65
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/505442208817960590001262087783.jpg",
-        "link": "https://www.promobit.com.br/oferta/jogo-edicao-standard-do-ea-sports-fc-27-para-ps4-e-ps5-ps5-pro-aprimorado-3280763/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 174.5,
-        "sem_juros": false,
-        "titulo": "Jogo Edição Standard do EA SPORTS FC 27 para PS4 e PS5 - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -21866,20 +21908,6 @@
       },
       {
         "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/324889724117960568099322639943.jpg",
-        "link": "https://www.promobit.com.br/oferta/jogo-ghost-of-yotei-ps5-1000047665-3280628/",
-        "loja": "KaBuM!",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 185.07,
-        "sem_juros": false,
-        "titulo": "Jogo Ghost of Yõtei PS5 - 1000047665",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/625051/xlarge/Suporte-Multifun-o-Cooler-Carregador-3-Usb-Playstation-5-Digital-Ultra-Base_1747745988.jpg",
         "link": "https://www.kabum.com.br/produto/625051/suporte-multifuncao-cooler-carregador-3-usb-playstation-5-digital-ultra-base",
@@ -21905,20 +21933,6 @@
         "titulo": "Bolsa Mochila Transporte Para Playstation 5 Digital Ultra E Ps4 Case Bag Preta",
         "valida": false,
         "valor_parcela": 28.55
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/280328789717960589444396043227.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-marvels-wolverine-ps5-edicao-padrao-ps5-pro-aprimorado-3280761/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 283.92,
-        "sem_juros": false,
-        "titulo": "Jogo Marvel's Wolverine - PS5 - Edição Padrão - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -21950,20 +21964,6 @@
       },
       {
         "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/669037028717960590052134101318.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-call-of-duty-modern-warfare-4-ps5-mw4-padrao-ps5-pro-aprimorado-3280766/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 297.41,
-        "sem_juros": false,
-        "titulo": "Jogo Call of Duty: Modern Warfare 4 - PS5 - MW4 Padrão - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/676702/xlarge/Suporte-Multifun-o-Cooler-LED-Para-Playstation-5-Fat-Slim-Carregador-Base-Branco_1767962627.jpg",
         "link": "https://www.kabum.com.br/produto/676702/suporte-multifuncao-cooler-led-para-playstation-5-fat-slim-carregador-base-branco",
@@ -21978,6 +21978,20 @@
       },
       {
         "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/783050905617960597264154017493.jpg",
+        "link": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-remix-green-3280870/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 317.35,
+        "sem_juros": false,
+        "titulo": "Controle Sem Fio Sony DualSense Hyperpop PS5 Remix Green",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/732583/xlarge/Bolsa-Premium-Mochila-Transporte-Para-Playstation-5-Fat-Digital-Ultra-E-Acess-rios-Azul_1746724879.jpg",
         "link": "https://www.kabum.com.br/produto/732583/bolsa-premium-mochila-transporte-para-playstation-5-fat-digital-ultra-e-acessorios-azul",
@@ -21989,6 +22003,20 @@
         "titulo": "Bolsa Premium Mochila Transporte Para Playstation 5 Fat Digital Ultra E Acessórios Azul",
         "valida": false,
         "valor_parcela": 34.98
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/957526116517960599004495316227.jpg",
+        "link": "https://www.promobit.com.br/oferta/controle-sony-dualsense-marvels-wolverine-ps5-3280886/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 379.24,
+        "sem_juros": false,
+        "titulo": "Controle Sony Dualsense Marvel's Wolverine PS5",
+        "valida": false,
+        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -22075,20 +22103,6 @@
         "valor_parcela": 133.99
       },
       {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/360343598417960553789356923299.png",
-        "link": "https://www.promobit.com.br/oferta/playstation-vr-2-ps5-headset-de-realidade-virtual-branco-3280531/",
-        "loja": "Mercado Livre",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 2208.6,
-        "sem_juros": false,
-        "titulo": "PlayStation VR 2 PS5 headset de realidade virtual branco",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
         "alertar": false,
         "cupom": null,
         "fonte": "zoom",
@@ -22159,9 +22173,9 @@
       {
         "alertar": false,
         "cupom": null,
-        "fonte": "zoom",
+        "fonte": "buscape",
         "imagem": "https://image.zst.com.br/20D469F740204695F01103C98C23C3C5_235_235.jpg",
-        "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+        "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
         "loja": "Magazine Luiza",
         "menor_preco": false,
         "motivo": "acima do limite normal (R$ 4000)",
@@ -22243,7 +22257,7 @@
         "loja": "Amazon",
         "motivo": "falta 'digital' no título",
         "parcelas": null,
-        "preco_total": 5319.9,
+        "preco_total": 5250.0,
         "sem_juros": false,
         "titulo": "Playstation 5 Slim 1TB",
         "valida": false,
@@ -22300,6 +22314,6 @@
       "normal": 4000.0,
       "parcelas_minimas": 10
     },
-    "ts": "2026-11-30T17:28:36+00:00"
+    "ts": "2026-11-30T17:38:04+00:00"
   }
 }

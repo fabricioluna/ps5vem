@@ -145,6 +145,11 @@
       "preco": 3885.64,
       "ts": "2026-11-27T21:57:12+00:00"
     },
+    "https://www.promobit.com.br/oferta/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital-3281223": {
+      "nivel": "especial",
+      "preco": 3999.0,
+      "ts": "2026-11-30T18:44:19+00:00"
+    },
     "https://www.promobit.com.br/oferta/playstation-5-digital-3269650": {
       "nivel": "normal",
       "preco": 3915.52,
@@ -1666,6 +1671,16 @@
       "preco": 3732.0,
       "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
       "ts": "2026-11-30T11:46:39+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/260502334317960635498812943450.png",
+      "link": "https://www.promobit.com.br/oferta/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital-3281223/",
+      "loja": "KaBuM!",
+      "nivel": "especial",
+      "preco": 3999.0,
+      "titulo": "Console Sony Playstation 5 Ssd 825GB Controle Sem Fio Dualsense 2 Jogos Digitais Edicao Digital",
+      "ts": "2026-11-30T18:44:19+00:00"
     }
   ],
   "falhas": {
@@ -1679,7 +1694,7 @@
     },
     "pelando": {
       "aviso_enviado": true,
-      "seguidas": 37
+      "seguidas": 38
     },
     "promobit": {
       "aviso_enviado": false,
@@ -1827,7 +1842,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.kabum.com.br/produto/1065184/console-playstation-5-sony-edicao-digital-marvel-s-wolverine-pacote-de-edicao-limitada-825-gb-amarelo-1000056865": {
       "fonte": "kabum",
@@ -1849,7 +1864,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4461.03,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco": {
       "fonte": "kabum",
@@ -1871,7 +1886,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
       "ultimo_preco": 4399.0,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.pelando.com.br/d/playstation-5-slim-digital-1tb-branco-5fd0": {
       "fonte": "pelando",
@@ -2335,6 +2350,17 @@
       "ultimo_preco": 4151.74,
       "ultimo_visto": "2026-11-28T04:06:49+00:00"
     },
+    "https://www.promobit.com.br/oferta/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital-3281223": {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/260502334317960635498812943450.png",
+      "link": "https://www.promobit.com.br/oferta/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital-3281223/",
+      "loja": "KaBuM!",
+      "menor_preco": 3999.0,
+      "primeiro_visto": "2026-11-30T18:44:19+00:00",
+      "titulo": "Console Sony Playstation 5 Ssd 825GB Controle Sem Fio Dualsense 2 Jogos Digitais Edicao Digital",
+      "ultimo_preco": 3999.0,
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
+    },
     "https://www.promobit.com.br/oferta/playstation-5-digital-3269650": {
       "fonte": "promobit",
       "imagem": "https://i.promobit.com.br/300/393195189617958108739374247715.jpg",
@@ -2366,7 +2392,7 @@
       "primeiro_visto": "2026-11-30T18:25:25+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4364.03,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.promobit.com.br/oferta/playstation-5-edicao-digital-825gb-1-controle-branco-sony-3237252": {
       "fonte": "promobit",
@@ -2773,7 +2799,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Pré-venda Console Playstation 5 Slim Edição Digital Bundle 30º Aniversário",
       "ultimo_preco": 7789.9,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k": {
       "fonte": "zoom",
@@ -2784,7 +2810,7 @@
       "primeiro_visto": "2026-11-19T21:04:33+00:00",
       "titulo": "PlayStation 5 Edição Digital 825GB",
       "ultimo_preco": 4461.03,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k": {
       "fonte": "zoom",
@@ -2795,7 +2821,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k": {
       "fonte": "zoom",
@@ -2806,7 +2832,7 @@
       "primeiro_visto": "2026-11-19T18:36:54+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4258.22,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "zoom",
@@ -2828,7 +2854,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 1TB",
       "ultimo_preco": 4492.14,
-      "ultimo_visto": "2026-11-30T18:34:53+00:00"
+      "ultimo_visto": "2026-11-30T18:44:19+00:00"
     },
     "https://www.zoom.com.br/lead?oid=1574164149": {
       "fonte": "zoom",
@@ -21653,6 +21679,13 @@
       "loja": "Amazon",
       "preco": 4492.14,
       "ts": "2026-11-30T18:34:53+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "id": "https://www.promobit.com.br/oferta/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital-3281223",
+      "loja": "KaBuM!",
+      "preco": 3999.0,
+      "ts": "2026-11-30T18:44:19+00:00"
     }
   ],
   "ultima_execucao": {
@@ -21679,6 +21712,20 @@
       }
     },
     "itens": [
+      {
+        "cupom": "DISCONELES",
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/741047125317944106614871334941.png",
+        "link": "https://www.promobit.com.br/oferta/r-500-off-no-console-sony-playstation-5-com-ssd-1tb-e-2-jogos-na-kabum-com-cupom-3281219/",
+        "loja": "KaBuM!",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 0.01,
+        "sem_juros": false,
+        "titulo": "R$ 500 OFF no Console Sony PlayStation 5 com SSD 1TB e 2 jogos na KaBuM! com cupom",
+        "valida": false,
+        "valor_parcela": null
+      },
       {
         "cupom": null,
         "fonte": "promobit",
@@ -21821,20 +21868,6 @@
       },
       {
         "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/894340587317960594536461448146.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-battlefield-6-ps5-edicao-standard-ps5-pro-aprimorado-3280830/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 115.46,
-        "sem_juros": false,
-        "titulo": "Jogo Battlefield 6 - PS5 - Edição Standard - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1036159/xlarge/Base-De-Resfriamento-Com-3-Velocidades-Compativel-Com-Ps5-slim-pro-Disco-E-Digital-Suporte-Vertical_1783419827.jpg",
         "link": "https://www.kabum.com.br/produto/1036159/base-de-resfriamento-com-3-velocidades-compativel-com-ps5-slim-pro-disco-e-digital-suporte-vertical",
@@ -21888,20 +21921,6 @@
         "titulo": "Base Suporte Para PS5 Playstation 5 FAT Digital Plataforma Stand + Parafuso",
         "valida": false,
         "valor_parcela": 27.98
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/790497027217960590751432899277.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-halo-campaign-evolved-ps5-standard-edition-ps5-pro-aprimorado-3280771/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 149.4,
-        "sem_juros": false,
-        "titulo": "Jogo Halo: Campaign Evolved - PS5 - Standard Edition - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -22170,6 +22189,23 @@
         "valor_parcela": null
       },
       {
+        "alertar": true,
+        "cupom": "400NOPS5",
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/260502334317960635498812943450.png",
+        "link": "https://www.promobit.com.br/oferta/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital-3281223/",
+        "loja": "KaBuM!",
+        "menor_preco": false,
+        "motivo": "21% abaixo da média recente (R$ 5079); oferta nova",
+        "nivel": "especial",
+        "parcelas": null,
+        "preco_total": 3999.0,
+        "sem_juros": false,
+        "titulo": "Console Sony Playstation 5 Ssd 825GB Controle Sem Fio Dualsense 2 Jogos Digitais Edicao Digital",
+        "valida": true,
+        "valor_parcela": null
+      },
+      {
         "alertar": false,
         "cupom": null,
         "fonte": "zoom",
@@ -22398,6 +22434,6 @@
       "normal": 4000.0,
       "parcelas_minimas": 10
     },
-    "ts": "2026-11-30T18:34:53+00:00"
+    "ts": "2026-11-30T18:44:19+00:00"
   }
 }

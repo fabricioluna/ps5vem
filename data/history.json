@@ -1659,7 +1659,7 @@
     },
     "pelando": {
       "aviso_enviado": false,
-      "seguidas": 1
+      "seguidas": 0
     },
     "promobit": {
       "aviso_enviado": false,
@@ -1807,7 +1807,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.kabum.com.br/produto/1065184/console-playstation-5-sony-edicao-digital-marvel-s-wolverine-pacote-de-edicao-limitada-825-gb-amarelo-1000056865": {
       "fonte": "kabum",
@@ -1829,7 +1829,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4558.03,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco": {
       "fonte": "kabum",
@@ -1851,7 +1851,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
       "ultimo_preco": 4649.07,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.pelando.com.br/d/playstation-5-slim-digital-1tb-branco-5fd0": {
       "fonte": "pelando",
@@ -2742,7 +2742,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Pré-venda Console Playstation 5 Slim Edição Digital Bundle 30º Aniversário",
       "ultimo_preco": 7789.9,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k": {
       "fonte": "zoom",
@@ -2753,7 +2753,7 @@
       "primeiro_visto": "2026-11-19T21:04:33+00:00",
       "titulo": "PlayStation 5 Edição Digital 825GB",
       "ultimo_preco": 4598.99,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k": {
       "fonte": "zoom",
@@ -2764,7 +2764,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k": {
       "fonte": "zoom",
@@ -2775,7 +2775,7 @@
       "primeiro_visto": "2026-11-19T18:36:54+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4299.0,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "zoom",
@@ -2797,7 +2797,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 1TB",
       "ultimo_preco": 4749.9,
-      "ultimo_visto": "2026-11-30T03:15:10+00:00"
+      "ultimo_visto": "2026-11-30T03:23:06+00:00"
     },
     "https://www.zoom.com.br/lead?oid=1574164149": {
       "fonte": "zoom",
@@ -20599,8 +20599,8 @@
         "status": "ok"
       },
       "pelando": {
-        "erro": "HTTP 403 em https://www.pelando.com.br/busca/ps5-slim-digital",
-        "status": "bloqueada"
+        "anuncios": 0,
+        "status": "ok"
       },
       "promobit": {
         "anuncios": 12,
@@ -20684,34 +20684,6 @@
       },
       {
         "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/666472936117959983379390602819.jpg",
-        "link": "https://www.promobit.com.br/oferta/capcom-resident-evil-4-ps5-3278007/",
-        "loja": "Amazon",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 105.08,
-        "sem_juros": false,
-        "titulo": "Capcom Resident Evil 4 - Ps5",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/607852947417959984507132398025.png",
-        "link": "https://www.promobit.com.br/oferta/metaphor-refantazio-playstation-5-3278008/",
-        "loja": "Amazon",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 116.0,
-        "sem_juros": false,
-        "titulo": "Metaphor: Refantazio – PlayStation 5",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1036159/xlarge/Base-De-Resfriamento-Com-3-Velocidades-Compativel-Com-Ps5-slim-pro-Disco-E-Digital-Suporte-Vertical_1783419827.jpg",
         "link": "https://www.kabum.com.br/produto/1036159/base-de-resfriamento-com-3-velocidades-compativel-com-ps5-slim-pro-disco-e-digital-suporte-vertical",
@@ -20765,20 +20737,6 @@
         "titulo": "Base Suporte Para PS5 Playstation 5 FAT Digital Plataforma Stand + Parafuso",
         "valida": false,
         "valor_parcela": 27.98
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/793124220417959940539268270031.jpg",
-        "link": "https://www.promobit.com.br/oferta/the-last-of-us-part-ii-remastered-ps5-midia-fisica-3277837/",
-        "loja": "Amazon",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 145.9,
-        "sem_juros": false,
-        "titulo": "The Last of Us Part II Remastered - PS5 (Mídia Física)",
-        "valida": false,
-        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -20909,6 +20867,34 @@
       {
         "cupom": null,
         "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/831712959517960081965506970847.jpg",
+        "link": "https://www.promobit.com.br/oferta/controle-joystick-sony-dualsense-sem-fio-ps5-white-3278325/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 272.0,
+        "sem_juros": false,
+        "titulo": "Controle JoyStick Sony Dualsense sem fio Ps5 White",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/208739568717960081929343918083.jpg",
+        "link": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278324/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 272.0,
+        "sem_juros": false,
+        "titulo": "Controle PS5 Sony Dualsense sem fio JoyStick - Midnight Black",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
         "imagem": "https://i.promobit.com.br/300/755759262817958092499024187532.png",
         "link": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278280/",
         "loja": "Shopee",
@@ -20950,6 +20936,62 @@
       },
       {
         "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/661846548617960081219059554808.jpg",
+        "link": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278316/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 303.0,
+        "sem_juros": false,
+        "titulo": "Controle Ps5 Sony Dualsense sem fio JoyStick - Midnight Black",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": "RESGATE NA ABA CUPONS SHOPEE",
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/581194966117960083217588828398.jpg",
+        "link": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278349/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 303.24,
+        "sem_juros": false,
+        "titulo": "Controle PS5 Sony Dualsense sem fio JoyStick - Midnight Black",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/568819529217960084363565992810.jpg",
+        "link": "https://www.promobit.com.br/oferta/grand-theft-auto-vi-playstation-5-3278365/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 319.0,
+        "sem_juros": false,
+        "titulo": "Grand Theft Auto VI PlayStation 5",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/250670577317960081956545058781.jpg",
+        "link": "https://www.promobit.com.br/oferta/grand-theft-auto-gta-vi-playstation-5-3278331/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 319.0,
+        "sem_juros": false,
+        "titulo": "Grand Theft Auto Gta Vi Playstation 5",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/732583/xlarge/Bolsa-Premium-Mochila-Transporte-Para-Playstation-5-Fat-Digital-Ultra-E-Acess-rios-Azul_1746724879.jpg",
         "link": "https://www.kabum.com.br/produto/732583/bolsa-premium-mochila-transporte-para-playstation-5-fat-digital-ultra-e-acessorios-azul",
@@ -20961,6 +21003,20 @@
         "titulo": "Bolsa Premium Mochila Transporte Para Playstation 5 Fat Digital Ultra E Acessórios Azul",
         "valida": false,
         "valor_parcela": 34.98
+      },
+      {
+        "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/405666089217960088248241739757.png",
+        "link": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-wolverine-3278363/",
+        "loja": "Shopee",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 379.0,
+        "sem_juros": false,
+        "titulo": "Controle Sem Fio Sony DualSense Wolverine",
+        "valida": false,
+        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -21061,37 +21117,6 @@
         "valor_parcela": null
       },
       {
-        "cupom": "BLACKAE6",
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/922890947217959980864306903073.png",
-        "link": "https://www.promobit.com.br/oferta/oculos-de-realidade-virtual-para-ps5-oled-3277997/",
-        "loja": "Aliexpress",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 2263.0,
-        "sem_juros": false,
-        "titulo": "Óculos de Realidade Virtual para PS5 Oled",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "alertar": false,
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/591806300917959945455527886794.jpg",
-        "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-1-controle-branco-3277847/",
-        "loja": "Amazon",
-        "menor_preco": false,
-        "motivo": "26% abaixo da média recente (R$ 5052); especial já avisado há 22 min",
-        "nivel": "especial",
-        "parcelas": null,
-        "preco_total": 3732.0,
-        "sem_juros": false,
-        "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
-        "valida": true,
-        "valor_parcela": null
-      },
-      {
         "alertar": false,
         "cupom": null,
         "fonte": "zoom",
@@ -21141,23 +21166,6 @@
         "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
         "valida": true,
         "valor_parcela": 469.9
-      },
-      {
-        "alertar": false,
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/420623585317959946633447122869.jpg",
-        "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277850/",
-        "loja": "Amazon",
-        "menor_preco": false,
-        "motivo": "acima do limite normal (R$ 4000)",
-        "nivel": "nenhum",
-        "parcelas": null,
-        "preco_total": 4508.0,
-        "sem_juros": false,
-        "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
-        "valida": true,
-        "valor_parcela": null
       },
       {
         "alertar": false,
@@ -21223,23 +21231,6 @@
         "titulo": "Playstation 5 Slim 1TB Bundle ASTRO BOT + Gran Turismo 7",
         "valida": false,
         "valor_parcela": 469.9
-      },
-      {
-        "alertar": false,
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/794633367117959972887512653617.jpg",
-        "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277969/",
-        "loja": "Amazon",
-        "menor_preco": false,
-        "motivo": "acima do limite normal (R$ 4000)",
-        "nivel": "nenhum",
-        "parcelas": null,
-        "preco_total": 4748.0,
-        "sem_juros": false,
-        "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
-        "valida": true,
-        "valor_parcela": null
       },
       {
         "alertar": false,
@@ -21337,6 +21328,6 @@
       "normal": 4000.0,
       "parcelas_minimas": 10
     },
-    "ts": "2026-11-30T03:15:10+00:00"
+    "ts": "2026-11-30T03:23:06+00:00"
   }
 }

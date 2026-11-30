@@ -1678,8 +1678,8 @@
       "seguidas": 0
     },
     "pelando": {
-      "aviso_enviado": false,
-      "seguidas": 5
+      "aviso_enviado": true,
+      "seguidas": 6
     },
     "promobit": {
       "aviso_enviado": false,
@@ -1739,7 +1739,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4369.9,
-      "ultimo_visto": "2026-11-30T11:27:47+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "buscape",
@@ -1827,7 +1827,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.kabum.com.br/produto/1065184/console-playstation-5-sony-edicao-digital-marvel-s-wolverine-pacote-de-edicao-limitada-825-gb-amarelo-1000056865": {
       "fonte": "kabum",
@@ -1849,7 +1849,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4598.99,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco": {
       "fonte": "kabum",
@@ -1866,12 +1866,12 @@
       "fonte": "kabum",
       "imagem": "https://images.kabum.com.br/produtos/fotos/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital_1765487654_original.jpg",
       "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
-      "loja": "KaBuM!",
+      "loja": "KaBuM! (oferta relâmpago)",
       "menor_preco": 4184.07,
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-      "ultimo_preco": 4649.07,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_preco": 4299.0,
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.pelando.com.br/d/playstation-5-slim-digital-1tb-branco-5fd0": {
       "fonte": "pelando",
@@ -2762,7 +2762,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Pré-venda Console Playstation 5 Slim Edição Digital Bundle 30º Aniversário",
       "ultimo_preco": 8199.9,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k": {
       "fonte": "zoom",
@@ -2773,7 +2773,7 @@
       "primeiro_visto": "2026-11-19T21:04:33+00:00",
       "titulo": "PlayStation 5 Edição Digital 825GB",
       "ultimo_preco": 4598.99,
-      "ultimo_visto": "2026-11-30T11:56:08+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k": {
       "fonte": "zoom",
@@ -2784,18 +2784,18 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k": {
       "fonte": "zoom",
       "imagem": "https://image.zst.com.br/D5CD8DD4A1A704B1CC4284D5C56968EA_235_235.jpg",
       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-      "loja": "Amazon",
+      "loja": "KaBuM!",
       "menor_preco": 3999.9,
       "primeiro_visto": "2026-11-19T18:36:54+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
-      "ultimo_preco": 4369.9,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_preco": 4299.0,
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "zoom",
@@ -2817,7 +2817,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 1TB",
       "ultimo_preco": 4691.08,
-      "ultimo_visto": "2026-11-30T13:31:07+00:00"
+      "ultimo_visto": "2026-11-30T13:40:38+00:00"
     },
     "https://www.zoom.com.br/lead?oid=1574164149": {
       "fonte": "zoom",
@@ -21278,6 +21278,34 @@
       "loja": "KaBuM!",
       "preco": 4649.07,
       "ts": "2026-11-30T13:21:30+00:00"
+    },
+    {
+      "fonte": "zoom",
+      "id": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+      "loja": "KaBuM!",
+      "preco": 4299.0,
+      "ts": "2026-11-30T13:40:38+00:00"
+    },
+    {
+      "fonte": "kabum",
+      "id": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
+      "loja": "KaBuM! (oferta relâmpago)",
+      "preco": 4299.0,
+      "ts": "2026-11-30T13:40:38+00:00"
+    },
+    {
+      "fonte": "buscape",
+      "id": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+      "loja": "Amazon",
+      "preco": 4369.9,
+      "ts": "2026-11-30T13:40:38+00:00"
+    },
+    {
+      "fonte": "zoom",
+      "id": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+      "loja": "Magazine Luiza",
+      "preco": 4598.99,
+      "ts": "2026-11-30T13:40:38+00:00"
     }
   ],
   "ultima_execucao": {
@@ -21299,7 +21327,7 @@
         "status": "ok"
       },
       "zoom": {
-        "anuncios": 9,
+        "anuncios": 10,
         "status": "ok"
       }
     },
@@ -21530,6 +21558,20 @@
       },
       {
         "cupom": null,
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/329650949317960453477557363691.jpg",
+        "link": "https://www.promobit.com.br/oferta/pragmata-playstation-5-3279543/",
+        "loja": "Amazon",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 195.41,
+        "sem_juros": false,
+        "titulo": "PRAGMATA - PlayStation 5",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/732581/xlarge/Bolsa-Mochila-Transporte-Para-Playstation-5-Digital-Ultra-E-Ps4-Case-Bag-Preta_1746724879.jpg",
         "link": "https://www.kabum.com.br/produto/732581/bolsa-mochila-transporte-para-playstation-5-digital-ultra-e-ps4-case-bag-preta",
@@ -21553,20 +21595,6 @@
         "preco_total": 272.0,
         "sem_juros": false,
         "titulo": "Controle JoyStick Sony Dualsense sem fio Ps5 White",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/208739568717960081929343918083.jpg",
-        "link": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278324/",
-        "loja": "Shopee",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 272.0,
-        "sem_juros": false,
-        "titulo": "Controle PS5 Sony Dualsense sem fio JoyStick - Midnight Black",
         "valida": false,
         "valor_parcela": null
       },
@@ -21800,6 +21828,40 @@
         "fonte": "zoom",
         "imagem": "https://image.zst.com.br/D5CD8DD4A1A704B1CC4284D5C56968EA_235_235.jpg",
         "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+        "loja": "KaBuM!",
+        "menor_preco": false,
+        "motivo": "acima do limite normal (R$ 4000)",
+        "nivel": "nenhum",
+        "parcelas": 10,
+        "preco_total": 4299.0,
+        "sem_juros": true,
+        "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
+        "valida": true,
+        "valor_parcela": 429.9
+      },
+      {
+        "alertar": false,
+        "cupom": null,
+        "fonte": "kabum",
+        "imagem": "https://images.kabum.com.br/produtos/fotos/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital_1765487654_original.jpg",
+        "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
+        "loja": "KaBuM! (oferta relâmpago)",
+        "menor_preco": false,
+        "motivo": "acima do limite normal (R$ 4000)",
+        "nivel": "nenhum",
+        "parcelas": 10,
+        "preco_total": 4299.0,
+        "sem_juros": false,
+        "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
+        "valida": true,
+        "valor_parcela": 429.9
+      },
+      {
+        "alertar": false,
+        "cupom": null,
+        "fonte": "buscape",
+        "imagem": "https://image.zst.com.br/D5CD8DD4A1A704B1CC4284D5C56968EA_235_235.jpg",
+        "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
         "loja": "Amazon",
         "menor_preco": false,
         "motivo": "acima do limite normal (R$ 4000)",
@@ -21848,6 +21910,23 @@
       {
         "alertar": false,
         "cupom": null,
+        "fonte": "zoom",
+        "imagem": "https://image.zst.com.br/20D469F740204695F01103C98C23C3C5_235_235.jpg",
+        "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+        "loja": "Magazine Luiza",
+        "menor_preco": false,
+        "motivo": "acima do limite normal (R$ 4000)",
+        "nivel": "nenhum",
+        "parcelas": 10,
+        "preco_total": 4598.99,
+        "sem_juros": false,
+        "titulo": "PlayStation 5 Edição Digital 825GB",
+        "valida": true,
+        "valor_parcela": 474.12
+      },
+      {
+        "alertar": false,
+        "cupom": null,
         "fonte": "kabum",
         "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/939943/xlarge/Playstation-5-Digital-825gb-Dualsense-Gran-Turismo-7-E-Astro-Bot_1794850716.jpg",
         "link": "https://www.kabum.com.br/produto/939943/console-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco",
@@ -21861,23 +21940,6 @@
         "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
         "valida": true,
         "valor_parcela": 474.12
-      },
-      {
-        "alertar": false,
-        "cupom": null,
-        "fonte": "kabum",
-        "imagem": "https://images.kabum.com.br/produtos/fotos/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital_1765487654_original.jpg",
-        "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
-        "loja": "KaBuM!",
-        "menor_preco": false,
-        "motivo": "acima do limite normal (R$ 4000)",
-        "nivel": "nenhum",
-        "parcelas": 10,
-        "preco_total": 4649.07,
-        "sem_juros": true,
-        "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-        "valida": true,
-        "valor_parcela": 464.9
       },
       {
         "alertar": false,
@@ -21901,6 +21963,20 @@
         "fonte": "zoom",
         "imagem": "https://image.zst.com.br/BDC06C552FF04EADDEAE478F5F5C225E_235_235.jpg",
         "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+        "loja": "KaBuM!",
+        "motivo": "falta 'digital' no título",
+        "parcelas": 10,
+        "preco_total": 4699.0,
+        "sem_juros": true,
+        "titulo": "Playstation 5 Slim 1TB Bundle ASTRO BOT + Gran Turismo 7",
+        "valida": false,
+        "valor_parcela": 469.9
+      },
+      {
+        "cupom": null,
+        "fonte": "buscape",
+        "imagem": "https://image.zst.com.br/BDC06C552FF04EADDEAE478F5F5C225E_235_235.jpg",
+        "link": "https://www.buscape.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
         "loja": "Amazon",
         "motivo": "falta 'digital' no título",
         "parcelas": null,
@@ -21954,13 +22030,27 @@
       },
       {
         "cupom": null,
+        "fonte": "buscape",
+        "imagem": "https://image.zst.com.br/3BFC0E2891E8BECDB6EA40D7EE4E72DD_375_375.jpg",
+        "link": "https://www.buscape.com.br/lead?oid=1523982356",
+        "loja": "Amazon",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 5699.9,
+        "sem_juros": false,
+        "titulo": "Console PS5 c/Drive Slim 1 TB c/ 1 Controle + Jogo Fifa 25",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
+        "cupom": null,
         "fonte": "zoom",
         "imagem": "https://image.zst.com.br/3BFC0E2891E8BECDB6EA40D7EE4E72DD_375_375.jpg",
         "link": "https://www.zoom.com.br/lead?oid=1523982356",
         "loja": "Amazon",
         "motivo": "falta 'digital' no título",
         "parcelas": null,
-        "preco_total": 5699.9,
+        "preco_total": 5999.9,
         "sem_juros": false,
         "titulo": "Console PS5 c/Drive Slim 1 TB c/ 1 Controle + Jogo Fifa 25",
         "valida": false,
@@ -21989,6 +22079,6 @@
       "normal": 4000.0,
       "parcelas_minimas": 10
     },
-    "ts": "2026-11-30T13:31:07+00:00"
+    "ts": "2026-11-30T13:40:38+00:00"
   }
 }

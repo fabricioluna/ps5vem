@@ -1679,7 +1679,7 @@
     },
     "pelando": {
       "aviso_enviado": true,
-      "seguidas": 35
+      "seguidas": 36
     },
     "promobit": {
       "aviso_enviado": false,
@@ -1827,7 +1827,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.kabum.com.br/produto/1065184/console-playstation-5-sony-edicao-digital-marvel-s-wolverine-pacote-de-edicao-limitada-825-gb-amarelo-1000056865": {
       "fonte": "kabum",
@@ -1849,7 +1849,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
       "ultimo_preco": 4461.03,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco": {
       "fonte": "kabum",
@@ -1871,7 +1871,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
       "ultimo_preco": 4399.0,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.pelando.com.br/d/playstation-5-slim-digital-1tb-branco-5fd0": {
       "fonte": "pelando",
@@ -2357,6 +2357,17 @@
       "ultimo_preco": 3732.0,
       "ultimo_visto": "2026-11-30T11:56:08+00:00"
     },
+    "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3281142": {
+      "fonte": "promobit",
+      "imagem": "https://i.promobit.com.br/300/423466471117960628186038518558.png",
+      "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3281142/",
+      "loja": "KaBuM!",
+      "menor_preco": 4364.03,
+      "primeiro_visto": "2026-11-30T18:25:25+00:00",
+      "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
+      "ultimo_preco": 4364.03,
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
+    },
     "https://www.promobit.com.br/oferta/playstation-5-edicao-digital-825gb-1-controle-branco-sony-3237252": {
       "fonte": "promobit",
       "imagem": "https://i.promobit.com.br/300/507805980817952412281804455396.png",
@@ -2762,7 +2773,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Pré-venda Console Playstation 5 Slim Edição Digital Bundle 30º Aniversário",
       "ultimo_preco": 7789.9,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k": {
       "fonte": "zoom",
@@ -2784,7 +2795,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB",
       "ultimo_preco": 4370.07,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k": {
       "fonte": "zoom",
@@ -2795,7 +2806,7 @@
       "primeiro_visto": "2026-11-19T18:36:54+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
       "ultimo_preco": 4258.22,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-edicao-digital-1tb-bundle-returnal-ratchet-clank": {
       "fonte": "zoom",
@@ -2817,7 +2828,7 @@
       "primeiro_visto": "2026-11-19T19:43:51+00:00",
       "titulo": "Playstation 5 Slim Edição Digital 1TB",
       "ultimo_preco": 4737.14,
-      "ultimo_visto": "2026-11-30T18:15:59+00:00"
+      "ultimo_visto": "2026-11-30T18:25:25+00:00"
     },
     "https://www.zoom.com.br/lead?oid=1574164149": {
       "fonte": "zoom",
@@ -21621,6 +21632,13 @@
       "loja": "Amazon",
       "preco": 7789.9,
       "ts": "2026-11-30T18:15:59+00:00"
+    },
+    {
+      "fonte": "promobit",
+      "id": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3281142",
+      "loja": "KaBuM!",
+      "preco": 4364.03,
+      "ts": "2026-11-30T18:25:25+00:00"
     }
   ],
   "ultima_execucao": {
@@ -21658,20 +21676,6 @@
         "preco_total": 29.98,
         "sem_juros": false,
         "titulo": "Jogo Mafia: Definitive Edition para PS5 - PS4 - PS5 Pro Aprimorado",
-        "valida": false,
-        "valor_parcela": null
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/861864218517960594053542027468.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-hogwarts-legacy-versao-ps5-edicao-standard-ps5-pro-aprimorado-3280820/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 29.99,
-        "sem_juros": false,
-        "titulo": "Jogo Hogwarts Legacy Versão PS5 - Edição Standard - PS5 Pro Aprimorado",
         "valida": false,
         "valor_parcela": null
       },
@@ -21744,20 +21748,6 @@
         "titulo": "Suporte Triplo Playstation 5 Slim Ps5 Disco Digital Base Apoio",
         "valida": false,
         "valor_parcela": 49.0
-      },
-      {
-        "cupom": null,
-        "fonte": "promobit",
-        "imagem": "https://i.promobit.com.br/300/297043780117960591769641807035.png",
-        "link": "https://www.promobit.com.br/oferta/jogo-grand-theft-auto-online-playstation5-ps5-3280786/",
-        "loja": "Playstation",
-        "motivo": "falta 'digital' no título",
-        "parcelas": null,
-        "preco_total": 49.95,
-        "sem_juros": false,
-        "titulo": "Jogo Grand Theft Auto Online (PlayStation5) - PS5",
-        "valida": false,
-        "valor_parcela": null
       },
       {
         "cupom": null,
@@ -22152,6 +22142,20 @@
         "valor_parcela": 133.99
       },
       {
+        "cupom": "KEKMELI",
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/560112313717960625886819836701.png",
+        "link": "https://www.promobit.com.br/oferta/volante-gamer-g29-driving-force-logitech-g-preto-3281116/",
+        "loja": "Mercado Livre",
+        "motivo": "falta 'digital' no título",
+        "parcelas": null,
+        "preco_total": 1303.0,
+        "sem_juros": false,
+        "titulo": "Volante Gamer G29 Driving Force Logitech G Preto",
+        "valida": false,
+        "valor_parcela": null
+      },
+      {
         "alertar": false,
         "cupom": null,
         "fonte": "zoom",
@@ -22167,6 +22171,23 @@
         "titulo": "Playstation 5 Slim Edição Digital 825GB Bundle ASTRO BOT + Gran Turismo 7",
         "valida": true,
         "valor_parcela": 483.89
+      },
+      {
+        "alertar": false,
+        "cupom": "100NOPS5",
+        "fonte": "promobit",
+        "imagem": "https://i.promobit.com.br/300/423466471117960628186038518558.png",
+        "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3281142/",
+        "loja": "KaBuM!",
+        "menor_preco": false,
+        "motivo": "acima do limite normal (R$ 4000)",
+        "nivel": "nenhum",
+        "parcelas": null,
+        "preco_total": 4364.03,
+        "sem_juros": false,
+        "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
+        "valida": true,
+        "valor_parcela": null
       },
       {
         "alertar": false,
@@ -22346,6 +22367,6 @@
       "normal": 4000.0,
       "parcelas_minimas": 10
     },
-    "ts": "2026-11-30T18:15:59+00:00"
+    "ts": "2026-11-30T18:25:25+00:00"
   }
 }
